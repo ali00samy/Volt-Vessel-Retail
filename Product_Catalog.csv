@@ -1,0 +1,36 @@
+Product_ID,Product_Name,Category,Cost_Price_EGP,Selling_Price_EGP,Current_Stock
+PRD-001,Philips Hue White Bulb,Lighting,450,750,85
+PRD-002,Xiaomi Yeelight LED Strip 5m,Lighting,320,550,120
+PRD-003,Smart WiFi Switch 1-Gang,Lighting,180,320,200
+PRD-004,Touch Dimmer Panel,Lighting,420,699,45
+PRD-005,Smart IR Blaster,Lighting,280,480,180
+PRD-006,Ring Video Doorbell Pro,Security,2800,4500,30
+PRD-007,Xiaomi Mi Camera 2K,Security,850,1400,65
+PRD-008,Smart Door/Window Sensor,Security,150,280,150
+PRD-009,PIR Motion Detector,Security,220,399,95
+PRD-010,Yale Smart Lock Keyless,Security,3200,5200,18
+PRD-011,Smart Smoke Detector,Security,380,650,70
+PRD-012,Google Nest Mini 2nd Gen,Audio,1100,1800,55
+PRD-013,Amazon Echo Dot 5th Gen,Audio,1400,2200,40
+PRD-014,JBL Flip 6 Portable,Audio,2100,3400,25
+PRD-015,Sonos One SL Speaker,Audio,4500,7200,12
+PRD-016,Philips Hue Color Ambiance,Lighting,650,1100,60
+PRD-017,Smart Ceiling Fan Controller,Lighting,350,580,75
+PRD-018,Outdoor Smart Floodlight,Lighting,580,950,40
+PRD-019,Smart Power Strip 4-Outlet,Lighting,280,450,130
+PRD-020,Aqara Smart Curtain Motor,Lighting,1200,1900,25
+PRD-021,Eufy Security Camera Outdoor,Security,1500,2400,45
+PRD-022,Smart Glass Break Sensor,Security,180,320,85
+PRD-023,Video Intercom System,Security,2200,3600,20
+PRD-024,Smart Safe Box Digital,Security,1800,2900,15
+PRD-025,Indoor Alarm Siren,Security,250,420,90
+PRD-026,Marshall Stanmore II BT,Audio,5500,8900,8
+PRD-027,Bose SoundLink Mini II,Audio,2800,4500,18
+PRD-028,Harman Kardon Onyx 6,Audio,3200,5100,14
+PRD-029,Smart Thermostat WiFi,Climate,1400,2300,35
+PRD-030,Smart AC Controller,Climate,480,780,95
+PRD-031,Air Quality Monitor,Climate,650,1050,55
+PRD-032,Smart Humidifier,Climate,520,850,70
+PRD-033,Google Nest Hub 2nd Gen,Audio,2400,3800,22
+PRD-034,Smart Water Leak Sensor,Security,140,260,120
+PRD-035,Zigbee Smart Gateway Hub,Lighting,380,620,80

@@ -1,0 +1,86 @@
+Customer_ID,Signup_Date,Location,Email_Status
+CUS-001,2025-01-12,New Cairo,Subscribed
+CUS-002,2025-01-18,Maadi,Subscribed
+CUS-003,2025-02-03,6th of October,Unsubscribed
+CUS-004,2025-02-14,Heliopolis,Subscribed
+CUS-005,2025-02-22,Nasr City,Subscribed
+CUS-006,2025-03-05,Zamalek,Subscribed
+CUS-007,2025-03-11,Alexandria,Unsubscribed
+CUS-008,2025-03-19,Giza,Subscribed
+CUS-009,2025-03-28,Sheikh Zayed,Subscribed
+CUS-010,2025-04-06,Dokki,Unsubscribed
+CUS-011,2025-04-15,New Cairo,Subscribed
+CUS-012,2025-04-22,Mohandessin,Subscribed
+CUS-013,2025-05-01,Maadi,Subscribed
+CUS-014,2025-05-10,El Rehab City,Unsubscribed
+CUS-015,2025-05-18,Heliopolis,Subscribed
+CUS-016,2025-05-27,Alexandria,Subscribed
+CUS-017,2025-06-04,6th of October,Subscribed
+CUS-018,2025-06-12,Nasr City,Unsubscribed
+CUS-019,2025-06-21,New Cairo,Subscribed
+CUS-020,2025-06-29,Sheikh Zayed,Subscribed
+CUS-021,2025-07-08,Zamalek,Subscribed
+CUS-022,2025-07-17,Madinaty,Unsubscribed
+CUS-023,2025-07-25,Giza,Subscribed
+CUS-024,2025-08-03,Mansoura,Subscribed
+CUS-025,2025-08-12,New Cairo,Subscribed
+CUS-026,2025-08-21,Mohandessin,Unsubscribed
+CUS-027,2025-09-02,Maadi,Subscribed
+CUS-028,2025-09-14,Heliopolis,Subscribed
+CUS-029,2025-10-05,El Shorouk,Subscribed
+CUS-030,2025-10-18,6th of October,Unsubscribed
+CUS-031,2025-11-02,Alexandria,Subscribed
+CUS-032,2025-11-20,New Cairo,Subscribed
+CUS-033,2025-12-08,Sheikh Zayed,Subscribed
+CUS-034,2025-12-25,Nasr City,Unsubscribed
+CUS-035,2026-01-05,Maadi,Subscribed
+CUS-036,2025-01-08,Dokki,Subscribed
+CUS-037,2025-01-15,El Rehab City,Subscribed
+CUS-038,2025-01-22,Madinaty,Unsubscribed
+CUS-039,2025-01-29,New Cairo,Subscribed
+CUS-040,2025-02-05,Heliopolis,Subscribed
+CUS-041,2025-02-12,Mansoura,Subscribed
+CUS-042,2025-02-19,6th of October,Unsubscribed
+CUS-043,2025-02-26,Zamalek,Subscribed
+CUS-044,2025-03-05,Alexandria,Subscribed
+CUS-045,2025-03-12,Maadi,Subscribed
+CUS-046,2025-03-19,Sheikh Zayed,Unsubscribed
+CUS-047,2025-03-26,Nasr City,Subscribed
+CUS-048,2025-04-02,Giza,Subscribed
+CUS-049,2025-04-09,New Cairo,Subscribed
+CUS-050,2025-04-16,Mohandessin,Unsubscribed
+CUS-051,2025-04-23,El Shorouk,Subscribed
+CUS-052,2025-04-30,Tanta,Subscribed
+CUS-053,2025-05-07,Heliopolis,Subscribed
+CUS-054,2025-05-14,Maadi,Unsubscribed
+CUS-055,2025-05-21,Port Said,Subscribed
+CUS-056,2025-05-28,New Cairo,Subscribed
+CUS-057,2025-06-04,6th of October,Subscribed
+CUS-058,2025-06-11,Dokki,Unsubscribed
+CUS-059,2025-06-18,Sheikh Zayed,Subscribed
+CUS-060,2025-06-25,Alexandria,Subscribed
+CUS-061,2025-07-02,Nasr City,Subscribed
+CUS-062,2025-07-09,El Rehab City,Unsubscribed
+CUS-063,2025-07-16,Madinaty,Subscribed
+CUS-064,2025-07-23,Helwan,Subscribed
+CUS-065,2025-07-30,New Cairo,Subscribed
+CUS-066,2025-08-06,Zamalek,Unsubscribed
+CUS-067,2025-08-13,Giza,Subscribed
+CUS-068,2025-08-20,Maadi,Subscribed
+CUS-069,2025-08-27,Mohandessin,Subscribed
+CUS-070,2025-09-03,Aswan,Unsubscribed
+CUS-071,2025-09-10,6th of October,Subscribed
+CUS-072,2025-09-17,Sheikh Zayed,Subscribed
+CUS-073,2025-09-24,Alexandria,Subscribed
+CUS-074,2025-10-01,New Cairo,Unsubscribed
+CUS-075,2025-10-08,Heliopolis,Subscribed
+CUS-076,2025-10-15,Luxor,Subscribed
+CUS-077,2025-10-22,Nasr City,Subscribed
+CUS-078,2025-10-29,Maadi,Unsubscribed
+CUS-079,2025-11-05,El Shorouk,Subscribed
+CUS-080,2025-11-12,Dokki,Subscribed
+CUS-081,2025-11-19,New Cairo,Subscribed
+CUS-082,2025-11-26,Ismailia,Unsubscribed
+CUS-083,2025-12-03,Sheikh Zayed,Subscribed
+CUS-084,2025-12-10,6th of October,Subscribed
+CUS-085,2025-12-17,Alexandria,Subscribed
